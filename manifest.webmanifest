@@ -1,0 +1,18 @@
+{
+  "name": "LIFEY – Manage Money. Achieve Dreams.",
+  "short_name": "LIFEY",
+  "description": "Plan your money and achieve your goals.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f7ff",
+  "theme_color": "#6858e8",
+  "icons": [
+    {
+      "src": "./lifey-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
